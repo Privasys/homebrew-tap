@@ -5,21 +5,21 @@
 class Privasys < Formula
   desc "Deploy and verify confidential apps from your terminal or your agent"
   homepage "https://privasys.org"
-  version "0.82.7"
+  version "0.82.8"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Privasys/cli/releases/download/v0.82.7/privasys_0.82.7_darwin_amd64.tar.gz"
-      sha256 "33f342a8c8ad606dd139a293f6b26053b5483888caeb5904348cacefe2088b47"
+      url "https://github.com/Privasys/cli/releases/download/v0.82.8/privasys_0.82.8_darwin_amd64.tar.gz"
+      sha256 "299424068c74801c732679f491c1d5c58a3966c36849b30206e7d7058b939abd"
 
       define_method(:install) do
         bin.install "privasys"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Privasys/cli/releases/download/v0.82.7/privasys_0.82.7_darwin_arm64.tar.gz"
-      sha256 "049aab6e6fb3760d73d38aedff034be05a27ddd7fe9b192545be16e5452faac4"
+      url "https://github.com/Privasys/cli/releases/download/v0.82.8/privasys_0.82.8_darwin_arm64.tar.gz"
+      sha256 "cb6e7ecc70969207cd080c14b46f37013570750471e735b924ddcc20800ef594"
 
       define_method(:install) do
         bin.install "privasys"
@@ -29,15 +29,15 @@ class Privasys < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Privasys/cli/releases/download/v0.82.7/privasys_0.82.7_linux_amd64.tar.gz"
-      sha256 "5d77042f9349a457a43efca9b170fc4b15a7622383c8c8ccaf05694043feedae"
+      url "https://github.com/Privasys/cli/releases/download/v0.82.8/privasys_0.82.8_linux_amd64.tar.gz"
+      sha256 "6188ed08a7a1d1dc00c1f6c0b560e971662eb7036c51c952ef11dae079454ac0"
       define_method(:install) do
         bin.install "privasys"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Privasys/cli/releases/download/v0.82.7/privasys_0.82.7_linux_arm64.tar.gz"
-      sha256 "fde17b274afd0d917de87894ce060709a4d14f47cf1ee4f363eebd32962e3d05"
+      url "https://github.com/Privasys/cli/releases/download/v0.82.8/privasys_0.82.8_linux_arm64.tar.gz"
+      sha256 "87ce2ca61aefb14617a2c3d2375095a0534120f13409b98f1a55d826c6707eb2"
       define_method(:install) do
         bin.install "privasys"
       end
